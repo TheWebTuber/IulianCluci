@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="nl" id="boven">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Concept voor het professionele portfolio van Iulian Cluci, met voorbeeldinhoud.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f5e6e8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Iulian Cluci | Portfolio">
+  <meta property="og:description" content="Concept voor het professionele portfolio van Iulian Cluci, met voorbeeldinhoud.">
+  <title>Iulian Cluci | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="profile.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#inhoud" data-copy="skip">Naar de inhoud</a>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a class="brand" href="#boven"><span class="brand-mark" aria-hidden="true">IC</span><span>Iulian Cluci</span></a>
+      <nav class="navigation" aria-label="Portfolio" hidden>
+        <a href="#ervaring" data-section="experience" data-copy="experience" hidden>Ervaring</a>
+        <a href="#opleiding" data-section="education" data-copy="education" hidden>Opleiding</a>
+        <a href="#projecten" data-section="projects" data-copy="projects" hidden>Projecten</a>
+      </nav>
+      <div class="languages" role="group" aria-label="Taal" hidden>
+        <button type="button" lang="nl" data-lang="nl" aria-label="Nederlands" aria-pressed="true">NL</button>
+        <button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+  <main id="inhoud" tabindex="-1">
+    <section class="hero shell" aria-labelledby="name">
+      <div class="intro">
+        <p class="eyebrow" data-copy="eyebrow">Concept · Voorbeeldinhoud</p>
+        <h1 id="name">Iulian <em>Cluci</em></h1>
+        <div class="short-rule" aria-hidden="true"></div>
+        <p class="role" id="profile-role" hidden></p>
+        <p class="intro-text" id="profile-intro">Een eerste opzet voor een professioneel portfolio. De achtergrond en projecten op deze pagina zijn voorbeelden.</p>
+        <a class="button" id="profile-action" href="#ervaring" data-copy="viewExperience" hidden>Bekijk ervaring</a>
+      </div>
+      <div class="portrait-frame" data-photo-slot="portrait">
+        <div class="portrait-art" aria-hidden="true"><span>IC</span></div>
+      </div>
+    </section>
+    <div class="profile-sections" id="profile-sections" hidden>
+      <section id="ervaring" class="section shell" data-section="experience" aria-labelledby="experience-title" hidden>
+        <h2 id="experience-title" data-copy="experience">Ervaring</h2>
+        <ol class="entries"></ol>
+      </section>
+      <section id="opleiding" class="section shell" data-section="education" aria-labelledby="education-title" hidden>
+        <h2 id="education-title" data-copy="education">Opleiding</h2>
+        <ol class="entries"></ol>
+      </section>
+      <section id="projecten" class="section shell" data-section="projects" aria-labelledby="projects-title" hidden>
+        <h2 id="projects-title" data-copy="projects">Projecten</h2>
+        <ol class="entries"></ol>
+      </section>
+    </div>
+    <section class="section shell gallery-section" id="fotos" aria-labelledby="gallery-title" hidden>
+      <h2 id="gallery-title" data-copy="gallery">In beeld</h2>
+      <div class="gallery">
+        <figure data-photo-slot="second" hidden></figure>
+        <figure data-photo-slot="third" hidden></figure>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <p>Iulian Cluci</p>
+      <a href="#boven" data-copy="top">Naar boven</a>
+    </div>
+  </footer>
+</body>
+</html>
