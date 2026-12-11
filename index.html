@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Concept voor het professionele portfolio van Iulian Cluci, met voorbeeldinhoud.">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#f5e6e8">
+  <meta name="theme-color" content="#0e1426">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Iulian Cluci | Portfolio">
   <meta property="og:description" content="Concept voor het professionele portfolio van Iulian Cluci, met voorbeeldinhoud.">
@@ -20,9 +20,9 @@
     <div class="shell header-inner">
       <a class="brand" href="#boven"><span class="brand-mark" aria-hidden="true">IC</span><span>Iulian Cluci</span></a>
       <nav class="navigation" aria-label="Portfolio" hidden>
+        <a href="#projecten" data-section="projects" data-copy="projects" hidden>Projecten</a>
         <a href="#ervaring" data-section="experience" data-copy="experience" hidden>Ervaring</a>
         <a href="#opleiding" data-section="education" data-copy="education" hidden>Opleiding</a>
-        <a href="#projecten" data-section="projects" data-copy="projects" hidden>Projecten</a>
       </nav>
       <div class="languages" role="group" aria-label="Taal" hidden>
         <button type="button" lang="nl" data-lang="nl" aria-label="Nederlands" aria-pressed="true">NL</button>
@@ -31,30 +31,35 @@
     </div>
   </header>
   <main id="inhoud" tabindex="-1">
-    <section class="hero shell" aria-labelledby="name">
-      <div class="intro">
-        <p class="eyebrow" data-copy="eyebrow">Concept · Voorbeeldinhoud</p>
-        <h1 id="name">Iulian <em>Cluci</em></h1>
-        <div class="short-rule" aria-hidden="true"></div>
-        <p class="role" id="profile-role" hidden></p>
-        <p class="intro-text" id="profile-intro">Een eerste opzet voor een professioneel portfolio. De achtergrond en projecten op deze pagina zijn voorbeelden.</p>
-        <a class="button" id="profile-action" href="#ervaring" data-copy="viewExperience" hidden>Bekijk ervaring</a>
-      </div>
-      <div class="portrait-frame" data-photo-slot="portrait">
-        <div class="portrait-art" aria-hidden="true"><span>IC</span></div>
+    <section class="hero" aria-labelledby="name">
+      <div class="shell hero-inner">
+        <div class="intro">
+          <p class="eyebrow" data-copy="eyebrow">Concept · Voorbeeldinhoud</p>
+          <h1 id="name">Iulian <span>Cluci</span></h1>
+          <p class="role" id="profile-role" hidden></p>
+          <p class="intro-text" id="profile-intro">Een eerste opzet voor een professioneel portfolio. De achtergrond en projecten op deze pagina zijn voorbeelden.</p>
+          <div class="hero-actions">
+            <a class="button" id="profile-action" href="#projecten" data-copy="viewProjects" hidden>Bekijk projecten</a>
+            <a class="button button-outline" id="email-link" href="mailto:iulian@example.com" data-copy="email" aria-describedby="email-note">Stuur een e-mail</a>
+          </div>
+          <p class="email-note" id="email-note"><span data-copy="sampleEmail">Voorbeeldadres</span><span id="email-address"></span></p>
+        </div>
+        <div class="portrait-frame" data-photo-slot="portrait">
+          <div class="portrait-art" aria-hidden="true"><span><i>&lt;</i>IC<i>/&gt;</i></span></div>
+        </div>
       </div>
     </section>
     <div class="profile-sections" id="profile-sections" hidden>
+      <section id="projecten" class="section shell projects" data-section="projects" aria-labelledby="projects-title" hidden>
+        <h2 id="projects-title" data-copy="projects">Projecten</h2>
+        <ol class="entries"></ol>
+      </section>
       <section id="ervaring" class="section shell" data-section="experience" aria-labelledby="experience-title" hidden>
         <h2 id="experience-title" data-copy="experience">Ervaring</h2>
         <ol class="entries"></ol>
       </section>
       <section id="opleiding" class="section shell" data-section="education" aria-labelledby="education-title" hidden>
         <h2 id="education-title" data-copy="education">Opleiding</h2>
-        <ol class="entries"></ol>
-      </section>
-      <section id="projecten" class="section shell" data-section="projects" aria-labelledby="projects-title" hidden>
-        <h2 id="projects-title" data-copy="projects">Projecten</h2>
         <ol class="entries"></ol>
       </section>
     </div>

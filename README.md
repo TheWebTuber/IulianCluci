@@ -4,6 +4,8 @@ Open `index.html` om het concept te bekijken. De site is statisch en gebruikt ge
 
 De rollen, opleidingen en projecten in `profile.js` zijn voorbeeldinhoud voor het gesprek met Iulian. Vervang ze in beide talen door de gegevens die Iulian bevestigt. Laat lege rubrieken als `[]` staan. Het menu toont alleen rubrieken met inhoud. Vervang bij publicatie ook het conceptlabel en de omschrijving in `index.html` en `site.js`. Haal daarna de `noindex`-tag weg als de site in zoekresultaten mag verschijnen.
 
+De e-mailknop opent de ingestelde mailapp. Vervang in `index.html` het adres in `href="mailto:iulian@example.com"` door het bevestigde adres. Het voorbeeldadres kan geen mail ontvangen. Zodra het adres is gewijzigd, verdwijnt de aanduiding voor het voorbeeldadres automatisch.
+
 ## Drie foto's toevoegen
 
 1. Plaats de foto's in `assets/images/`. Gebruik bijvoorbeeld `portret.jpg`, `foto-2.jpg` en `foto-3.jpg`. WebP en PNG werken ook.

@@ -2,33 +2,33 @@
 
 const PROFILE = {
   nl: {
-    role: "Voorbeeldprofiel · Projectondersteuning",
-    intro: "Ik breng graag overzicht in een project. Ik luister, maak afspraken concreet en zorg dat het team weet wat de volgende stap is.",
+    role: "Voorbeeldprofiel · Softwareontwikkeling",
+    intro: "Ik vind het leuk om een lastig probleem terug te brengen tot een kleine, bruikbare oplossing. Ik bouw die stap voor stap en test of ze werkt in de praktijk.",
     experience: [
-      { title: "Ondersteuning van een projectteam", meta: "Voorbeeldrol bij een organisatie", text: "Planningen bijhouden, acties uit overleggen samenvatten en samen met het team zorgen dat iedereen over dezelfde informatie beschikt." },
-      { title: "Samenwerken aan een evenement", meta: "Voorbeeld van vrijwilligerswerk", text: "Taken verdelen, vragen van deelnemers beantwoorden en na afloop bespreken wat bij een volgende editie beter kan." },
+      { title: "Meewerken aan een webapp", meta: "Voorbeeldrol · Ontwikkeling", text: "Een formulier bouwen, feedback uit een codereview verwerken en foutmeldingen testen met ongeldige invoer." },
+      { title: "Gebruikers helpen met technische vragen", meta: "Voorbeeldrol · IT-ondersteuning", text: "Een probleem reproduceren, de oorzaak uitzoeken en kort opschrijven hoe een collega het kan oplossen." },
     ],
     education: [
-      { title: "Een praktijkgerichte opleiding", meta: "Opleiding, instelling en periode in te vullen", text: "Hier kan Iulian vertellen welke vakken of opdrachten hem aanspraken en wat hij daarvan nu gebruikt." },
+      { title: "Een opleiding richting ICT", meta: "Voorbeeld · Instelling en periode in te vullen", text: "Hier kan Iulian een programmeeropdracht beschrijven en vertellen wat hij daarvan heeft geleerd." },
     ],
     projects: [
-      { title: "Een duidelijkere start voor nieuwe teamleden", meta: "Voorbeeldproject · Inwerken", text: "Veelgestelde vragen verzamelen, een korte startgids maken en die laten uitproberen door iemand die nieuw is in het team." },
-      { title: "Een overzicht van lopende taken", meta: "Voorbeeldproject · Planning", text: "De belangrijkste deadlines bij elkaar brengen en per taak zichtbaar maken wie aan zet is." },
+      { title: "Een dashboard voor lopende taken", meta: "Voorbeeldproject · Webapp", text: "Een dashboard ontwerpen dat taken groepeert op status. Met filters kun je snel zien wat aandacht nodig heeft, ook op mobiel.", tags: ["HTML", "CSS", "JavaScript"] },
+      { title: "CSV-bestanden automatisch controleren", meta: "Voorbeeldproject · Automatisering", text: "Een script schrijven dat ontbrekende velden en dubbele regels opspoort en in een kort rapport laat zien waar de invoer moet worden gecorrigeerd.", tags: ["Python", "CSV", "CLI"] },
     ],
   },
   en: {
-    role: "Sample profile · Project support",
-    intro: "I enjoy bringing structure to a project. I listen, turn decisions into actions and make sure the team knows what comes next.",
+    role: "Sample profile · Software development",
+    intro: "I enjoy breaking a tricky problem down into a small, useful solution. I build it step by step and test whether it works in practice.",
     experience: [
-      { title: "Supporting a project team", meta: "Example role at an organisation", text: "Keeping plans up to date, summarising actions from meetings and helping the team work from the same information." },
-      { title: "Helping run an event", meta: "Example of volunteer work", text: "Sharing tasks, answering participants’ questions and discussing what could work better next time." },
+      { title: "Contributing to a web app", meta: "Sample role · Development", text: "Building a form, acting on code review feedback and testing error messages with invalid input." },
+      { title: "Helping users with technical questions", meta: "Sample role · IT support", text: "Reproducing a problem, tracing its cause and writing down the steps a colleague can use to fix it." },
     ],
     education: [
-      { title: "Practice-based education", meta: "Programme, institution and dates to be added", text: "Iulian can use this space to describe the classes or assignments that interested him and what he still uses from them today." },
+      { title: "An ICT programme", meta: "Example · Institution and dates to be added", text: "Iulian can use this space to describe a programming assignment and explain what he learned from it." },
     ],
     projects: [
-      { title: "A clearer start for new team members", meta: "Sample project · Onboarding", text: "Collecting common questions, writing a short guide and asking a new team member to try it out." },
-      { title: "An overview of work in progress", meta: "Sample project · Planning", text: "Bringing the main deadlines together and making it clear who is responsible for each next step." },
+      { title: "A dashboard for work in progress", meta: "Sample project · Web app", text: "Designing a dashboard that groups tasks by status. Filters make it easy to see what needs attention, including on mobile.", tags: ["HTML", "CSS", "JavaScript"] },
+      { title: "Checking CSV files automatically", meta: "Sample project · Automation", text: "Writing a script that finds missing fields and duplicate rows, then produces a short report showing where the input needs correcting.", tags: ["Python", "CSV", "CLI"] },
     ],
   },
   photos: [

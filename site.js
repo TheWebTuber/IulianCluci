@@ -4,18 +4,23 @@ const labels = {
   nl: {
     skip: "Naar de inhoud", eyebrow: "Concept · Voorbeeldinhoud",
     experience: "Ervaring", education: "Opleiding", projects: "Projecten",
-    gallery: "In beeld", top: "Naar boven", viewExperience: "Bekijk ervaring", language: "Taal",
+    gallery: "In beeld", top: "Naar boven", viewProjects: "Bekijk projecten", language: "Taal",
+    email: "Stuur een e-mail", sampleEmail: "Voorbeeldadres", emailSubject: "Kennismaken met Iulian Cluci",
     description: "Concept voor het professionele portfolio van Iulian Cluci, met voorbeeldinhoud.",
   },
   en: {
     skip: "Skip to content", eyebrow: "Draft · Sample content",
     experience: "Experience", education: "Education", projects: "Projects",
-    gallery: "In pictures", top: "Back to top", viewExperience: "View experience", language: "Language",
+    gallery: "In pictures", top: "Back to top", viewProjects: "View projects", language: "Language",
+    email: "Send an email", sampleEmail: "Example address", emailSubject: "Getting in touch with Iulian Cluci",
     description: "Draft professional portfolio for Iulian Cluci, with sample content.",
   },
 };
 
 const categories = ["experience", "education", "projects"];
+const emailLink = document.getElementById("email-link");
+const emailAddress = new URL(emailLink.href).pathname;
+const isSampleEmail = emailAddress.toLowerCase().endsWith("@example.com");
 const languageControl = document.querySelector(".languages");
 const buttons = [...languageControl.querySelectorAll("button[data-lang]")];
 let currentLanguage;
@@ -29,9 +34,15 @@ function makeElement(tag, text, className) {
 
 function createEntry(entry) {
   const item = document.createElement("li");
-  item.append(makeElement("h3", entry.title));
   if (entry.meta) item.append(makeElement("p", entry.meta, "entry-meta"));
+  item.append(makeElement("h3", entry.title));
   if (entry.text) item.append(makeElement("p", entry.text));
+  if (entry.tags?.length) {
+    const tags = document.createElement("ul");
+    tags.className = "tags";
+    tags.append(...entry.tags.map(tag => makeElement("li", tag)));
+    item.append(tags);
+  }
   return item;
 }
 
@@ -50,6 +61,7 @@ function setLanguage(language) {
   for (const button of buttons) {
     button.setAttribute("aria-pressed", String(button.dataset.lang === language));
   }
+  emailLink.href = "mailto:" + emailAddress + "?subject=" + encodeURIComponent(dictionary.emailSubject);
 
   const role = document.getElementById("profile-role");
   role.textContent = profile.role;
@@ -69,7 +81,7 @@ function setLanguage(language) {
   }
   document.querySelector(".navigation").hidden = !hasSections;
   document.getElementById("profile-sections").hidden = !hasSections;
-  document.getElementById("profile-action").hidden = profile.experience.length === 0;
+  document.getElementById("profile-action").hidden = profile.projects.length === 0;
 
   for (const photo of PROFILE.photos) {
     const img = document.querySelector('[data-photo-slot="' + photo.slot + '"] img');
@@ -93,6 +105,9 @@ for (const button of buttons) {
 }
 setLanguage(languageFromUrl());
 languageControl.hidden = false;
+document.getElementById("email-address").textContent = " · " + emailAddress;
+document.getElementById("email-note").hidden = !isSampleEmail;
+if (!isSampleEmail) emailLink.removeAttribute("aria-describedby");
 
 for (const photo of PROFILE.photos) {
   if (!photo.file) continue;
